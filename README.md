@@ -33,6 +33,8 @@ The primary components include:
 | Player | Represents individual participants. |
 | GameService | Centralized service responsible for managing game instances. |
 
+![UML Class Diagram](diagrams/UML-Class-Diagram.jpg)
+
 ### Object-Oriented Design Principles
 
 The design incorporates three major object-oriented programming principles:
